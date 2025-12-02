@@ -218,3 +218,23 @@ class Database {
 Implementasikan konsep modularisasi pada kode program pada praktukum sebelumnya
 dengan menggunakan class library untuk form dan database connection.
 
+#### Jawab:
+
+Struktur Folder
+
+projek/
+│── index.php → Router utama aplikasi
+│── config/
+│ └── config.php → Konfigurasi koneksi database
+│── classes/
+│ ├── database.php → Class Database (CRUD & koneksi)
+│ └── form.php → Class Form Builder
+│── modules/
+│ └── user/
+│ ├── list.php → Menampilkan semua data barang
+│ ├── add.php → Form tambah data
+│ ├── edit.php → Form edit data
+│ ├── delete.php → Hapus data
+│ ├── proses_add.php → Proses tambah data
+│ └── proses_edit.php → Proses update data
+└── assets/
