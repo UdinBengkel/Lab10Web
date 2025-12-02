@@ -223,20 +223,20 @@ dengan menggunakan class library untuk form dan database connection.
 Struktur Folder
 ```markdown
 projek/
-│── index.php → Router utama aplikasi
+│── index.php
 │── config/
-│ └── config.php → Konfigurasi koneksi database
+│ └── config.php
 │── classes/
-│ ├── database.php → Class Database (CRUD & koneksi)
-│ └── form.php → Class Form Builder
+│ ├── database.php
+│ └── form.php
 │── modules/
 │ └── user/
-│ ├── list.php → Menampilkan semua data barang
-│ ├── add.php → Form tambah data
-│ ├── edit.php → Form edit data
-│ ├── delete.php → Hapus data
-│ ├── proses_add.php → Proses tambah data
-│ └── proses_edit.php → Proses update data
+│ ├── list.php
+│ ├── add.php
+│ ├── edit.php
+│ ├── delete.php
+│ ├── proses_add.php
+│ └── proses_edit.php
 └── assets/
 ```
 
