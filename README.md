@@ -244,7 +244,7 @@ projek/
 
 #####  Class Database (classes/database.php)
 
-Class ini berfungsi untuk:
+##### Class ini berfungsi untuk:
 
 - Membuka koneksi database
 - Menjalankan query
