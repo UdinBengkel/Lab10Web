@@ -56,7 +56,7 @@ $b->tampilWarna();
 ```
 <img src="gambar/2.png" width="500"/>
 
-#### Class Library
+### Class Library
 
 ##### Contoh class library untuk membuat form.
 ```php
@@ -128,7 +128,7 @@ echo "</body></html>";
 <img src="gambar/1.png" width="500"/>
 
 ##### Contoh lainnya untuk database connection dan query.
-```
+```php
 <?php
 class Database {
     protected $host;
@@ -211,3 +211,10 @@ class Database {
 }
 ?>
 ```
+
+
+### Pertanyaan dan Tugas
+
+Implementasikan konsep modularisasi pada kode program pada praktukum sebelumnya
+dengan menggunakan class library untuk form dan database connection.
+
