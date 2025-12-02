@@ -7,7 +7,7 @@
 ### Langkah-langkah Praktikum
 
 #### Buat file baru dengan nama mobil.php
-```
+```php
 <?php
 /**
  * Program sederhana pendefinisian class dan pemanggilan class.
@@ -59,7 +59,7 @@ $b->tampilWarna();
 #### Class Library
 
 ##### Contoh class library untuk membuat form.
-```
+```php
 <?php
 /**
  * Nama Class: Form
@@ -107,7 +107,7 @@ class Form
 ```
 
 ##### Contoh implementasi pemanggilan class library form.php
-```
+```php
 <?php
 /**
 * Program memanfaatkan Program 10.2 untuk membuat form inputan sederhana.
